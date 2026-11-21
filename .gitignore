@@ -2,3 +2,5 @@ target/
 *.wasm
 scripts/.deploy-state
 test_snapshots/
+config.bat
+node_modules
